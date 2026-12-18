@@ -1,15 +1,34 @@
 import {Video} from '@remotion/media';
-import {AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, Img, interpolate, random, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {lineare} from '../lib/audio.ts';
-import {eImmagine} from '../lib/progetto.ts';
+import {trovaGrafica} from '../grafica/registro.ts';
+import {eImmagine, nomeGrafica} from '../lib/progetto.ts';
 import type {Clip, Progetto} from '../lib/progetto.ts';
 import {CLAMP, CURVE} from '../lib/stili.ts';
 
 const pieno = {width: '100%', height: '100%'} as const;
 
 const Sorgente: React.FC<{clip: Clip; volume: number; adatta: 'cover' | 'contain'}> = ({clip, volume, adatta}) => {
-  const {fps} = useVideoConfig();
+  const {fps, width, height} = useVideoConfig();
   const objectPosition = `${clip.fuoco.x}% ${clip.fuoco.y}%`;
+  const grafica = nomeGrafica(clip.src);
+  if (grafica) {
+    // disegnata alle sue misure e poi adattata alla tela
+    const {Componente, formato} = trovaGrafica(grafica);
+    const rapporti = [width / formato.width, height / formato.height];
+    return (
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}>
+        <Sequence
+          from={-Math.round(clip.inizioSec * fps)}
+          width={formato.width}
+          height={formato.height}
+          style={{position: 'relative', inset: 'auto', flexShrink: 0, width: formato.width, height: formato.height, scale: adatta === 'cover' ? Math.max(...rapporti) : Math.min(...rapporti)}}
+        >
+          <Componente />
+        </Sequence>
+      </AbsoluteFill>
+    );
+  }
   if (eImmagine(clip.src)) {
     return <Img src={staticFile(clip.src)} style={{...pieno, objectFit: adatta, objectPosition}} />;
   }

@@ -6,7 +6,7 @@ const colore = z.string().regex(/^#[0-9a-fA-F]{6}$/, 'usa un colore tipo #FFD600
 const punto = z.object({x: z.number().min(0).max(100), y: z.number().min(0).max(100)});
 
 export const clipSchema = z.object({
-  /** percorso dentro public/, es. media/partita.mp4. Anche immagini. */
+  /** percorso dentro public/, es. media/partita.mp4. Anche immagini, oppure "grafica:nome" per grafiche/nome.tsx */
   src: z.string().min(1),
   inizioSec: z.number().min(0).default(0),
   /** secondi di SORGENTE: a velocita 0.5 occupano il doppio nel video */
@@ -136,5 +136,8 @@ export const DIMENSIONI = {
 } as const;
 
 export const COMPOSIZIONE = {short: 'Short', gaming: 'Gaming', lungo: 'Lungo'} as const;
+
+/** "grafica:nome" -> "nome", altrimenti null */
+export const nomeGrafica = (src: string) => src.match(/^grafica:([a-z0-9-]+)$/)?.[1] ?? null;
 
 export const eImmagine = (src: string) => /\.(png|jpe?g|webp|avif)$/i.test(src);

@@ -8,6 +8,7 @@ Da leggere prima di ogni video. Ricerca del 18 dicembre 2026, basata sui quattro
 | `02-video-gaming.md` | highlight, fail, momenti epici, facecam, copyright dei giochi |
 | `03-shorts-tiktok-reels.md` | qualsiasi video verticale |
 | `04-remotion.md` | prima di modificare il codice in `src/` |
+| `06-grafica.md` | locandine, post, loghi e animazioni create da zero |
 | `05-preferenze.md` | sempre: gusti dell'utente, vincono sulle regole generali |
 
 **Se i file si contraddicono:** vale questo riassunto, poi il file dell'argomento. Per le API di Remotion vale sempre il file 04.

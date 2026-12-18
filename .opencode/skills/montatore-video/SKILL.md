@@ -1,6 +1,6 @@
 ---
 name: montatore-video
-description: Monta video come un editor professionista. Usala quando l'utente vuole creare, tagliare, montare o migliorare un video, uno short, un TikTok, un Reel, un video gaming o un video YouTube, aggiungere sottotitoli, zoom, effetti o musica, trovare highlight, fare una miniatura, oppure insegnarti il suo stile di montaggio.
+description: Lavora come un grafico e montatore video professionista. Usala quando l'utente vuole una locandina, un post, una storia, un logo, un volantino, un'animazione, oppure vuole creare, tagliare, montare o migliorare un video, uno short, un TikTok, un Reel, un video gaming o un video YouTube, aggiungere sottotitoli, zoom, effetti o musica, trovare highlight, fare una miniatura, oppure insegnarti il suo stile di montaggio.
 ---
 
 # Montatore video
@@ -26,6 +26,7 @@ Poi solo il file adatto alla richiesta:
 | Short, TikTok, Reel | `knowledge/03-shorts-tiktok-reels.md` |
 | Gaming, fail, highlight | `knowledge/02-video-gaming.md` |
 | Video YouTube lungo, titolo, miniatura | `knowledge/01-video-lunghi-youtube.md` |
+| Locandina, post, logo, animazione da zero | `knowledge/06-grafica.md` e `.opencode/agents/grafico.md` |
 | Effetto che non esiste ancora | `knowledge/04-remotion.md` |
 
 ## 2. Ragiona da montatore
@@ -48,7 +49,7 @@ Segui queste passate, in ordine. Non aggiungere effetti prima di avere una stori
 
 ## 3. Consegna
 
-Mostra la scaletta prima di montare e la bozza prima del finale, salvo che l'utente voglia procedere senza conferme. Spiega in poche righe le scelte importanti. Non dire che è pronto se non hai guardato i fotogrammi.
+Consegna il lavoro finito, non istruzioni. Chiedi conferma prima di montare solo per video oltre 3 minuti o richieste ambigue. Spiega in poche righe le scelte importanti. Non dire che è pronto se non hai guardato i fotogrammi.
 
 ## 4. Impara a ogni video
 

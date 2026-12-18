@@ -17,6 +17,7 @@
     "bozza": "node scripts/render.ts bozza",
     "finale": "node scripts/render.ts finale",
     "miniatura": "node scripts/render.ts miniatura",
+    "grafica": "node scripts/grafica.ts",
     "srt": "node scripts/srt.ts",
     "suoni": "node scripts/suoni.ts",
     "tipi": "tsc --noEmit",

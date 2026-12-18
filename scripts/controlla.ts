@@ -1,10 +1,11 @@
 /** npm run controlla -- progetti/x.json  ->  errori che bloccano il render e avvisi di montaggio */
 import {existsSync} from 'node:fs';
+import path from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {eImmagine} from '../src/lib/progetto.ts';
+import {eImmagine, nomeGrafica} from '../src/lib/progetto.ts';
 import type {Progetto} from '../src/lib/progetto.ts';
 import {durataTotale, posizioni} from '../src/lib/timeline.ts';
-import {infoMedia, leggiProgetto, pubblico} from './comune.ts';
+import {infoMedia, leggiProgetto, pubblico, RADICE} from './comune.ts';
 import type {Info} from './comune.ts';
 
 export const controlla = async (p: Progetto) => {
@@ -16,7 +17,10 @@ export const controlla = async (p: Progetto) => {
     p.voce, p.musica?.src, p.facecam?.src, p.sottotitoli?.file, p.miniatura?.src,
   ].filter((f): f is string => Boolean(f));
   for (const f of new Set(file)) {
-    if (!existsSync(pubblico(f))) errori.push(`File mancante: public/${f}`);
+    const grafica = nomeGrafica(f);
+    if (grafica) {
+      if (!existsSync(path.join(RADICE, 'grafiche', `${grafica}.tsx`))) errori.push(`Grafica mancante: grafiche/${grafica}.tsx`);
+    } else if (!existsSync(pubblico(f))) errori.push(`File mancante: public/${f}`);
     else if (!eImmagine(f) && !f.endsWith('.json')) {
       try {
         info.set(f, await infoMedia(pubblico(f)));

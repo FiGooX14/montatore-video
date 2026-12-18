@@ -5,5 +5,5 @@
     "esModuleInterop": true, "resolveJsonModule": true, "isolatedModules": true, "noUnusedLocals": true,
     "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "types": ["node", "react"]
   },
-  "include": ["src", "scripts", "test", "remotion.config.ts"]
+  "include": ["src", "grafiche", "scripts", "test", "remotion.config.ts"]
 }

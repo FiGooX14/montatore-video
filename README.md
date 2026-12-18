@@ -1,6 +1,6 @@
 # Montatore video
 
-Un montatore video e motion designer da usare con un agente AI. Scrivi cosa vuoi, lui prepara scaletta, montaggio, sottotitoli, effetti e video finale.
+Trasforma OpenCode in un grafico e montatore video professionista. Scrivi cosa vuoi e lui lo fa: locandine, post, loghi, animazioni, short, video gaming e video YouTube.
 
 **In breve: clona la repo, apri la cartella con OpenCode, scrivi cosa vuoi e lui sa già cosa fare.**
 
@@ -17,11 +17,15 @@ npm run demo             # crea i filmati di esempio, circa un minuto
 opencode
 ```
 
-Metti i tuoi filmati in `public/media/`, poi scrivi per esempio:
+Aprendo OpenCode in questa cartella trovi già attivo l'agente **grafico**. Scrivi normalmente:
 
 ```
-/nuovo-short prendi media/intervista.mp4 e fanne uno short sui tre errori più comuni
+fammi una locandina per il torneo di sabato 21 alle 22, squadre da 3
+fammi un'animazione di 6 secondi per annunciare il nuovo video
+prendi media/intervista.mp4 e fanne uno short sui tre errori più comuni
 ```
+
+Filmati, foto e loghi vanno in `public/media/`. I lavori finiti escono in `out/`. Scegli un modello che sappia **vedere le immagini**: così controlla da solo il risultato.
 
 ## La skill
 
@@ -49,6 +53,7 @@ Puoi anche scrivere normalmente, senza comandi.
 
 ## Cosa sa fare
 
+- Locandine, post, loghi e animazioni create da zero, in PNG, JPG, PDF o MP4
 - Trascrizione in italiano sul tuo computer, senza servizi esterni
 - Taglio automatico delle pause, con sottotitoli che seguono i tagli
 - Sottotitoli parola per parola (short, gaming) o a frase (video lunghi), più file SRT
@@ -74,9 +79,11 @@ I video escono in `out/`.
 ```
 AGENTS.md            istruzioni per l'agente
 opencode.json        configurazione di OpenCode
+.opencode/agents/    l'agente grafico, attivo da solo
 .opencode/skills/    la skill montatore-video
 .opencode/commands/  i comandi con la barra
 knowledge/           regole di montaggio con fonti, e le tue preferenze
+grafiche/            un file per ogni grafica o animazione
 progetti/            un file JSON per ogni video
 public/media/        i tuoi filmati (non finiscono su GitHub)
 public/suoni/        effetti sonori
