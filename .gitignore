@@ -1,0 +1,13 @@
+node_modules/
+out/
+temp/
+whisper.cpp/
+.remotion/
+.DS_Store
+*.log
+.env*
+# i media dell'utente restano sul computer
+public/media/*
+!public/media/.gitkeep
+public/demo/
+avanzamento.txt

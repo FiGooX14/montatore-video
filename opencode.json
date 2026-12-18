@@ -1,0 +1,4 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["knowledge/00-riassunto.md", "knowledge/05-preferenze.md"]
+}

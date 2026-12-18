@@ -1,0 +1,26 @@
+{
+  "formato": "short",
+  "nome": "esempio-short",
+  "promessa": "Tre errori che rovinano un video e come evitarli",
+  "fps": 30,
+  "clip": [
+    {"src": "demo/gioco.mp4", "inizioSec": 5.2, "durataSec": 2.4, "zoom": {"a": 1.12, "alSec": 0.8}, "scossaAlSec": 0.8},
+    {"src": "demo/gioco.mp4", "inizioSec": 0.5, "durataSec": 2.6, "fuoco": {"x": 40, "y": 50}},
+    {"src": "demo/facecam.mp4", "inizioSec": 5, "durataSec": 2.6, "zoom": {"a": 1.1, "alSec": 1.2}},
+    {"src": "demo/gioco.mp4", "inizioSec": 3, "durataSec": 2.4, "adatta": "sfondo"}
+  ],
+  "testi": [
+    {"testo": "Stai sbagliando i tuoi video", "daSec": 0, "durataSec": 2.2, "stile": "hook"},
+    {"testo": "1/3", "daSec": 2.4, "durataSec": 2.4, "stile": "etichetta"},
+    {"testo": "2/3", "daSec": 5, "durataSec": 2.4, "stile": "etichetta"},
+    {"testo": "3/3", "daSec": 7.6, "durataSec": 2.4, "stile": "etichetta"}
+  ],
+  "suoni": [
+    {"src": "suoni/impatto.wav", "alSec": 0.8, "volumeDb": -10},
+    {"src": "suoni/pop.wav", "alSec": 2.4},
+    {"src": "suoni/pop.wav", "alSec": 5},
+    {"src": "suoni/pop.wav", "alSec": 7.6}
+  ],
+  "musica": {"src": "demo/musica.wav", "licenza": "Generata da questa repo"},
+  "sottotitoli": {"file": "demo/parole.json"}
+}

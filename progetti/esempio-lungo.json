@@ -1,0 +1,21 @@
+{
+  "formato": "lungo",
+  "nome": "esempio-lungo",
+  "promessa": "Come nasce un montaggio, dal primo taglio al finale",
+  "fps": 30,
+  "clip": [
+    {"src": "demo/facecam.mp4", "inizioSec": 0, "durataSec": 4, "zoom": {"a": 1.06, "durataSec": 4}},
+    {"src": "demo/gioco.mp4", "inizioSec": 1, "durataSec": 4, "transizione": "dissolvenza"},
+    {"src": "demo/facecam.mp4", "inizioSec": 5, "durataSec": 3, "transizione": "scorrimento"}
+  ],
+  "broll": [{"src": "demo/gioco.mp4", "inizioSec": 5, "daSec": 2, "durataSec": 1.5}],
+  "testi": [
+    {"testo": "Nome Cognome", "sotto": "Montaggio video", "daSec": 0.3, "durataSec": 1.6, "stile": "nome"},
+    {"testo": "Il primo taglio", "sotto": "Capitolo 1", "daSec": 4.2, "durataSec": 2, "stile": "titolo"}
+  ],
+  "suoni": [{"src": "suoni/whoosh.wav", "alSec": 4.1, "volumeDb": -16}],
+  "musica": {"src": "demo/musica.wav", "licenza": "Generata da questa repo"},
+  "sottotitoli": {"file": "demo/parole.json"},
+  "endScreen": {"durataSec": 5, "testo": "Il prossimo video è qui"},
+  "miniatura": {"src": "demo/facecam.mp4", "alSec": 7, "testo": "Primo taglio", "scala": 1.5, "spostaX": 24, "fuoco": {"x": 50, "y": 50}}
+}

@@ -1,0 +1,81 @@
+# Montatore video
+
+Un montatore video e motion designer da usare con un agente AI. Scrivi cosa vuoi, lui prepara scaletta, montaggio, sottotitoli, effetti e video finale.
+
+**In breve: clona la repo, apri la cartella con OpenCode, scrivi cosa vuoi e lui sa già cosa fare.**
+
+## Iniziare
+
+Servono [Node.js](https://nodejs.org) 22.18 o successivo e [OpenCode](https://opencode.ai).
+
+```bash
+git clone git@github.com:FiGooX14/montatore-video.git
+cd montatore-video
+npm install
+npm run demo      # crea i filmati di esempio, circa un minuto
+opencode
+```
+
+Metti i tuoi filmati in `public/media/`, poi scrivi per esempio:
+
+```
+/nuovo-short prendi media/intervista.mp4 e fanne uno short sui tre errori più comuni
+```
+
+## Comandi in OpenCode
+
+| Comando | Cosa fa |
+|---|---|
+| `/nuovo-short` | Video verticale per Shorts, TikTok e Reels |
+| `/nuovo-video-gaming` | Video gaming con highlight, zoom, rallenty e facecam |
+| `/nuovo-video-lungo` | Video YouTube 16:9 con miniatura e sottotitoli |
+| `/trova-highlight` | Cerca i momenti migliori in una registrazione |
+| `/miniatura` | Crea la miniatura |
+| `/controlla-video` | Rivede un montaggio e dice cosa migliorare |
+| `/impara` | Ricorda un tuo gusto per i prossimi video |
+
+Puoi anche scrivere normalmente, senza comandi.
+
+## Cosa sa fare
+
+- Trascrizione in italiano sul tuo computer, senza servizi esterni
+- Taglio automatico delle pause, con sottotitoli che seguono i tagli
+- Sottotitoli parola per parola (short, gaming) o a frase (video lunghi), più file SRT
+- Zoom, rallenty, scossa, lampo, transizioni, b-roll, facecam agganciata al gioco
+- Musica che si abbassa quando qualcuno parla e volume finale a -14 LUFS
+- Effetti sonori propri, senza licenze di terzi
+- Controllo automatico: file mancanti, testi troppo brevi, lampi pericolosi, zoom sgranati, musica senza licenza
+
+## Usarla senza agente
+
+```bash
+npm run controlla  -- progetti/esempio-short.json
+npm run fotogrammi -- progetti/esempio-short.json
+npm run bozza      -- progetti/esempio-short.json
+npm run finale     -- progetti/esempio-short.json
+npm run studio
+```
+
+I video escono in `out/`.
+
+## Com'è fatta
+
+```
+AGENTS.md            istruzioni per l'agente
+opencode.json        configurazione di OpenCode
+.opencode/commands/  i comandi con la barra
+knowledge/           regole di montaggio con fonti, e le tue preferenze
+progetti/            un file JSON per ogni video
+public/media/        i tuoi filmati (non finiscono su GitHub)
+public/suoni/        effetti sonori
+scripts/             trascrizione, tagli, controlli, render
+src/                 motore di montaggio in Remotion
+```
+
+## Da sapere
+
+- La prima trascrizione scarica un modello da 0,5 a 1,5 GB. Su Mac servono gli strumenti da riga di comando: `xcode-select --install`.
+- La ricerca degli highlight usa solo i picchi di volume: propone, non decide.
+- La trascrizione può sbagliare nomi e numeri: rileggila sempre.
+- **Licenza di Remotion:** gratis per privati e aziende fino a 3 persone; da 4 persone serve quella a pagamento. Dettagli su [remotion.dev/license](https://www.remotion.dev/license).
+- Musica, giochi, font e filmati hanno licenze proprie: controllale prima di pubblicare.

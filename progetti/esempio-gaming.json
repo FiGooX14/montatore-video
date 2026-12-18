@@ -1,0 +1,22 @@
+{
+  "formato": "gaming",
+  "nome": "esempio-gaming",
+  "promessa": "Un colpo impossibile con pochissima vita",
+  "fps": 60,
+  "clip": [
+    {"src": "demo/gioco.mp4", "inizioSec": 3, "durataSec": 2.5, "zoom": {"a": 1.1, "durataSec": 2.5}},
+    {"src": "demo/gioco.mp4", "inizioSec": 5.5, "durataSec": 1, "velocita": 0.5, "zoom": {"da": 1.1, "a": 1.3, "alSec": 1, "durataSec": 0.15}, "scossaAlSec": 1, "lampoAlSec": 1, "volumeDb": -12},
+    {"src": "demo/gioco.mp4", "inizioSec": 6.5, "durataSec": 1.5, "facecam": "piena"},
+    {"src": "demo/gioco.mp4", "inizioSec": 8, "durataSec": 2, "facecam": "grande"}
+  ],
+  "facecam": {"src": "demo/facecam.mp4", "angolo": "basso-sinistra", "larghezza": 384},
+  "testi": [
+    {"testo": "Vita al 22%. Un solo colpo.", "daSec": 0, "durataSec": 2.2, "stile": "hook"},
+    {"testo": "Preso!", "daSec": 3.6, "durataSec": 0.9, "stile": "urlo"}
+  ],
+  "suoni": [
+    {"src": "suoni/riser.wav", "alSec": 2, "volumeDb": -14},
+    {"src": "suoni/impatto.wav", "alSec": 3.5, "volumeDb": -8}
+  ],
+  "musica": {"src": "demo/musica.wav", "licenza": "Generata da questa repo"}
+}
