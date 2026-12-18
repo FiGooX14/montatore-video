@@ -6,6 +6,7 @@
   "description": "Montatore video e motion designer in Remotion, guidato da un agente AI",
   "engines": {"node": ">=22.18"},
   "scripts": {
+    "installa-skill": "node scripts/installa-skill.ts",
     "studio": "remotion studio",
     "demo": "node scripts/demo.ts",
     "trascrivi": "node scripts/trascrivi.ts",

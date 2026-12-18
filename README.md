@@ -12,7 +12,8 @@ Servono [Node.js](https://nodejs.org) 22.18 o successivo e [OpenCode](https://op
 git clone git@github.com:FiGooX14/montatore-video.git
 cd montatore-video
 npm install
-npm run demo      # crea i filmati di esempio, circa un minuto
+npm run installa-skill   # insegna a OpenCode a montare, da qualsiasi cartella
+npm run demo             # crea i filmati di esempio, circa un minuto
 opencode
 ```
 
@@ -21,6 +22,16 @@ Metti i tuoi filmati in `public/media/`, poi scrivi per esempio:
 ```
 /nuovo-short prendi media/intervista.mp4 e fanne uno short sui tre errori più comuni
 ```
+
+## La skill
+
+`montatore-video` insegna a OpenCode a lavorare come un montatore: studiare il materiale, costruire la storia, tagliare, rifinire e rivedere. OpenCode può caricarla da solo quando parli di video. Per richiamarla tu:
+
+```
+@montatore-video monta questa partita in un video di 5 minuti
+```
+
+Impara i tuoi gusti: quando dici «gli zoom così sono troppi, vale per sempre», lo scrive in `knowledge/05-preferenze.md` e lo rilegge la volta dopo.
 
 ## Comandi in OpenCode
 
@@ -63,6 +74,7 @@ I video escono in `out/`.
 ```
 AGENTS.md            istruzioni per l'agente
 opencode.json        configurazione di OpenCode
+.opencode/skills/    la skill montatore-video
 .opencode/commands/  i comandi con la barra
 knowledge/           regole di montaggio con fonti, e le tue preferenze
 progetti/            un file JSON per ogni video
